@@ -28,3 +28,9 @@ On each cluster node install the check script, e.g. for tuxlite LAMP:
 ```
 /home/<user>/domains/<node>/public_html/checkserver.php
 ```
+
+## AI-assisted documentation
+
+The maintainer used AI tools to help update this README. This disclosure
+covers recent documentation work and makes no claim about how the original
+project was written.
